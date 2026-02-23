@@ -9,12 +9,17 @@
     <meta property="og:image" content="{% static 'img/@1x/preview.jpg' %}"/>
     <link rel="canonical" href="https://01.imaq.kz/"/>
     <script type="application/ld+json">
+
         {
             "@context":"http://schema.org",
             "@type":"Organization",
             "name":"01.imaq.kz",
+
+            
             "url":"https://01.imaq.kz/",
-            "logo":"https://01.imaq.kz/static/img/logo_img.svg"
+            "logo":"https://01.imaq.kz/static/img/logo_img.svg" 
+
+
         }
     </script>
     <script type="application/ld+json">
@@ -47,8 +52,6 @@
                             {% include "includes/main/index_documents.html" %}
                             <!-- Управление рисками -->
                             {% include "includes/main/index_risks.html" %}
-                            <!-- Кауипмедиа -->
-                            {% include "includes/main/index_qauipmedia.html" %}
 
                         </div>
                         <div class="flex flex-col w-full">
@@ -86,8 +89,6 @@
                 {% include "includes/main/index_documents.html" %}
                 <!-- Управление рисками -->
                 {% include "includes/main/index_risks.html" %}
-                <!-- Кауипмедиа -->
-                {% include "includes/main/index_qauipmedia.html" %}
                 <!-- Календарь событий -->
                 {% include "includes/main/calendar.html" %}
                 <!-- Кейсы автоматизации -->

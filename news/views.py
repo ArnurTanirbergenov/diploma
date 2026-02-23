@@ -105,8 +105,7 @@ def index(request):
     # documents
     documents = Document.objects.all()[:3]
 
-    # qauipmedia
-    videos = Qauipmedia.objects.all().order_by('-valid_from')[:2]
+
 
     # auth modal
     show_sms_confirm_modal = bool(request.session.get('user_email'))
@@ -136,7 +135,6 @@ def index(request):
         'checklists_categories': checklists_categories,
         'grouped_checklists': grouped_checklists,
         'analytics_articles': analytics_articles,
-        'videos': videos,
         # calendar
         'calendar_year': calendar_year,
         'calendar_month': calendar_month,
@@ -207,10 +205,7 @@ def get_news_by_date_api(request):
     return render(request, 'includes/news/calendar_news.html', context)
 
 
-def qauipmedia(request):
-    videos = Qauipmedia.objects.all().order_by('-valid_from')
-    context = {'videos': videos}
-    return render(request, 'pages/qauipmedia.html', context)
+
 
 
 def all_news(request):

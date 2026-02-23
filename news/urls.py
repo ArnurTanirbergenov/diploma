@@ -24,7 +24,7 @@ urlpatterns = [
     path('author/<str:uid>/', views.author, name='author'),
     path('about/', views.about, name='about'),
     path('site_maps/', views.maps, name='maps'),
-    path('qauipmedia/', views.qauipmedia, name='qauipmedia'),
+
     path('documents/', views.documents_view, name='documents'),
     path('laws/', views.laws_view, name='laws'),
     path('laws/<str:id>/comment', views.create_law_comment, name='create_law_comment'),
